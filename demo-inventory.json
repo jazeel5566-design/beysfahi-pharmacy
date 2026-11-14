@@ -1,0 +1,59 @@
+{
+ "_note": "Made-up stock for testing BeysFahi on staging. Not a real pharmacy.",
+ "items": [
+  {
+   "name": "Panadol",
+   "strength": "500 mg",
+   "form": "Tablet",
+   "quantity": 240,
+   "price": 25,
+   "code": "PAN500",
+   "updated_at": "2026-10-23T08:00:00Z",
+   "supplier_cost": 14.2,
+   "notes": "reorder Friday"
+  },
+  {
+   "name": "Amoxil",
+   "strength": "500 mg",
+   "form": "Capsule",
+   "quantity": 60,
+   "price": 185,
+   "code": "AMX500",
+   "updated_at": "2026-10-23T08:00:00Z",
+   "prescriber": "Dr. Example"
+  },
+  {
+   "name": "Zyrtec",
+   "strength": "10 mg",
+   "form": "Tablet",
+   "quantity": 0,
+   "price": 84,
+   "code": "ZYR10",
+   "updated_at": "2026-10-22T17:30:00Z",
+   "supplier_cost": 51
+  },
+  {
+   "name": "Ventolin",
+   "strength": "100 mcg",
+   "form": "Inhaler",
+   "quantity": 12,
+   "price": 210,
+   "code": "VEN100",
+   "updated_at": "2026-10-23T08:00:00Z"
+  },
+  {
+   "name": "Losec",
+   "strength": "20 mg",
+   "form": "Capsule",
+   "quantity": 45,
+   "price": 181,
+   "code": "LOS20",
+   "updated_at": "2026-10-23T08:00:00Z",
+   "internal_shelf": "B4"
+  },
+  {
+   "code": "BROKEN1",
+   "notes": "missing name and quantity: skipped"
+  }
+ ]
+}
